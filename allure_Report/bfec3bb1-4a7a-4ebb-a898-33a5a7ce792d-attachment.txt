@@ -1,0 +1,4 @@
+[32mINFO    [0m root:test_login.py:26 Test case 001 is start
+[32mINFO    [0m root:test_login.py:28 going to url
+[32mINFO    [0m root:test_login.py:30 verify page title
+[32mINFO    [0m root:test_login.py:33 Test case001 is passed
